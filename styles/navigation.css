@@ -1,0 +1,36 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+
+.navigation {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 2rem;
+  margin-bottom: 3rem;
+}
+
+.side-nav {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+
+.side-nav a {
+  /* color: hsl(262 80% 45%); */
+  color: hsl(240 5% 40%);
+  text-decoration: none;
+}
+
+.side-nav a.active {
+  color: hsl(262 80% 45%);
+}

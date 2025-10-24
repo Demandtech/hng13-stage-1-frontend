@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="styles/contact.css" />
+    <link rel="stylesheet" href="styles/navigation.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <div class="side-nav">
+          <a href="/index.html">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="header">
+        <h1>Get in Touch</h1>
+        <p>Have a question or want to work together? Feel free to reach out!</p>
+      </div>
+
+      <div class="card">
+        <div
+          data-testid="test-contact-success"
+          id="success"
+          class="success-message"
+          style="display: none"
+        >
+          Thank you for your message! I'll get back to you as soon as possible.
+        </div>
+        <form id="contactForm" novalidate class="contact-form">
+          <h3>Contact Form</h3>
+          <p>Fill out the form below and I'll get back to you soon.</p>
+          <div>
+            <label for="name">Full Name *</label>
+            <input
+              data-testid="test-contact-name"
+              type="text"
+              id="name"
+              name="name"
+            />
+            <div
+              data-testid="test-contact-error-name"
+              class="error-message"
+              id="error-name"
+            ></div>
+          </div>
+          <div>
+            <label for="email">Email Address *</label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              data-testid="test-contact-email"
+            />
+            <div
+              id="error-email"
+              class="error-message"
+              data-testid="test-contact-error-email"
+            ></div>
+          </div>
+          <div>
+            <label for="subject">Subject *</label>
+            <input
+              data-testid="test-contact-subject"
+              type="text"
+              id="subject"
+              name="subject"
+            />
+            <div
+              data-testid="test-contact-error-subject"
+              class="error-message"
+              id="error-subject"
+            ></div>
+          </div>
+          <div>
+            <label for="message">Message *</label>
+            <textarea
+              data-testid="test-contact-message"
+              id="message"
+              name="message"
+              rows="5"
+            ></textarea>
+            <div
+              data-testid="test-contact-error-message"
+              class="error-message"
+              id="error-message"
+            ></div>
+          </div>
+          <button data-testid="test-contact-submit" type="submit">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+  <script type="text/javascript" src="./app.js"></script>
+</html>
